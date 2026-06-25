@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AylanCraft</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'VT323', monospace;
+        user-select: none;
+        background: #111;
+        overflow: hidden;
+        color: white;
+      }
+      #root {
+        width: 100vw;
+        height: 100vh;
+      }
+      
+      /* Pixelated scaling for textures */
+      img {
+        image-rendering: pixelated;
+      }
+
+      /* Game-like scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.3);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #555;
+        border: 1px solid #222;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #777;
+      }
+
+      .text-shadow {
+        text-shadow: 2px 2px 0 #000;
+      }
+      .text-shadow-sm {
+        text-shadow: 1px 1px 0 #000;
+      }
+      
+      /* Crosshair centering */
+      .crosshair-container {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+        z-index: 50;
+        mix-blend-mode: difference;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "@react-three/drei": "https://aistudiocdn.com/@react-three/drei@^10.7.7",
+    "three": "https://aistudiocdn.com/three@^0.181.2",
+    "@react-three/fiber": "https://aistudiocdn.com/@react-three/fiber@^9.4.0",
+    "zustand": "https://aistudiocdn.com/zustand@^5.0.8",
+    "nanoid": "https://aistudiocdn.com/nanoid@^5.1.6",
+    "@react-three/cannon": "https://aistudiocdn.com/@react-three/cannon@^6.6.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
